@@ -1,15 +1,32 @@
-# 🛡️ Senior Cloud & Security Engineer (IAM | DevSecOps | AppSec)
+# 🛡️ Cloud & Identity Security Engineer | Zero Trust · PAM · DevSecOps
 
-I am a **Senior Cloud & Security Engineer** and **Blue Team Analyst** with over **9 years** of experience in architecting, engineering, and automating resilient cybersecurity programs across multi-cloud environments (Azure, GCP, AWS, OCI). My approach is focused on aligning robust security controls with business agility and measurable results.
+**9+ years** building security programs across **Azure, OCI, GCP and AWS**: Zero Trust (SSE/ZTNA/DLP), identity security (PAM/IGA, phishing-resistant MFA), secure SDLC with **GitHub Advanced Security**, and SAP/BTP security. Blue Team at heart: everything I build has to be detectable, auditable and automated.
+
+### 🧰 Focus areas
+- **Zero Trust / SSE:** ZTNA, SWG, CASB, DLP, DSPM
+- **Identity:** PAM, IGA, FIDO2 / phishing-resistant MFA, UEBA
+- **DevSecOps:** GHAS (CodeQL, Dependabot, Secret Scanning), Azure DevOps, IaC security
+- **Governance:** ISO 27001, NIST CSF, SAP/BTP security
+- **Detection & Response:** threat hunting, Wazuh, Defender XDR/Sentinel (KQL), DFIR
 
 ---
- 
-### 🔭 I’m currently working on ...
 
-* **Secure Data Engineering Pipeline:** Engineering end-to-end security and **Data Governance** for **critical data pipelines**, focusing on encryption, **DLP**, and robust **IAM** across data lakes.
-* **AWS & CySA+ Roadmap:** Actively pursuing the **AWS Solutions Architect Associate** and **CompTIA CySA+** certifications to validate advanced cloud architecture and defensive security analysis skills.
-* **AI-Powered Blue Team:** Building ML models and automation workflows for **proactive threat prioritization** and optimizing SOAR efficiency.
-  
+### 📌 Featured projects
+
+| Project | What it shows |
+|---|---|
+| [**nvd-vuln-intelligence**](https://github.com/Null-bin/nvd-vuln-intelligence) | Airflow + PostgreSQL pipeline: 330k+ CVEs, public-exploit detection, risk prioritization and squad routing |
+| [**devsecops-pipeline-templates**](https://github.com/Null-bin/devsecops-pipeline-templates) | Azure Pipelines templates with mandatory gates: CodeQL/GHAzDO, Gitleaks, Semgrep, Trivy, SBOM, ZAP, auto-rollback |
+| [**ir-threat-hunting**](https://github.com/Null-bin/ir-threat-hunting) | C2 & persistence hunting (Windows/Linux) + Wazuh rules + Defender XDR KQL, MITRE-mapped |
+| [**powershell-security-toolkit**](https://github.com/Null-bin/powershell-security-toolkit) | Windows Golden Image hardening, IR triage and AD audit |
+| [**TerraformAzureSQL**](https://github.com/Null-bin/TerraformAzureSQL) | Zero Trust Azure SQL: Entra ID-only auth, Private Endpoint, auditing, Checkov CI |
+| [**s3-security-scanner**](https://github.com/Null-bin/s3-security-scanner) | S3 public-exposure audit with least-privilege IAM and CI gate |
+
+### 🔭 Currently working on
+- **Secure data pipelines:** encryption, DLP and IAM for data lakes (Snowflake, OCI)
+- **AI for the Blue Team:** GenAI + vector search for alert triage and SOAR automation
+- **Next certs:** AWS Solutions Architect Associate · CompTIA CySA+
+
 ---
 
 ### 📊 My GitHub Stats 
@@ -31,9 +48,7 @@ I am a **Senior Cloud & Security Engineer** and **Blue Team Analyst** with over 
 
 ---
 
-### Technologies and Tools
-
-Aqui estão algumas das tecnologias com as quais tenho trabalhado:
+### 🛠️ Technologies and Tools
 
 <p align="left">
   <a href="https://azure.microsoft.com" target="_blank"> <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white" alt="Azure"/> </a>
@@ -48,9 +63,24 @@ Aqui estão algumas das tecnologias com as quais tenho trabalhado:
 
 ---
 
-### Featured Certifications
+### 🏅 Featured Certifications
 
-<p align="left"><img src="https://img.shields.io/badge/SailPoint-Identity%20Security-blue?style=for-the-badge&logo=sailpoint" alt="SailPoint Identity Security"/>   <img src="https://img.shields.io/badge/Microsoft-GitHub%20Advanced%20Security-grey?style=for-the-badge&logo=github" alt="GitHub Advanced Security"/>   <img src="https://img.shields.io/badge/Aviatrix-Multicloud%20Network-darkblue?style=for-the-badge&logo=aviatrix" alt="Aviatrix Certified Engineer"/>   <img src="https://img.shields.io/badge/Calico-Certified%20Operator-red?style=for-the-badge&logo=tigera" alt="Calico Certified Operator"/>   <img src="https://img.shields.io/badge/Oracle-OCI%20Architect-red?style=for-the-badge&logo=oracle" alt="OCI Architect Certified"/>   <img src="https://img.shields.io/badge/Análise-Cyber%20Threat%20Intelligence-black?style=for-the-badge&logo=dataiku" alt="CTI Analyst"/> </p>
+<p align="left">
+  <img src="https://img.shields.io/badge/GitHub-Advanced%20Security%20GH--500-grey?style=for-the-badge&logo=github" alt="GitHub Advanced Security GH-500"/>
+  <img src="https://img.shields.io/badge/Netskope-Security%20Architect-0B1F3A?style=for-the-badge" alt="Netskope Certified Security Architect"/>
+  <img src="https://img.shields.io/badge/SAP-Security%20Administrator-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" alt="SAP Certified Security Administrator"/>
+  <img src="https://img.shields.io/badge/SAP-BTP%20Solution%20Architect-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" alt="SAP Certified Solution Architect - SAP BTP"/>
+  <img src="https://img.shields.io/badge/NIST%20CSF-Lead%20Implementer-1f4e79?style=for-the-badge" alt="NIST CSF Lead Implementer"/>
+  <img src="https://img.shields.io/badge/ISO-27001-1f4e79?style=for-the-badge" alt="ISO 27001"/>
+  <img src="https://img.shields.io/badge/Oracle-Generative%20AI%20Professional-red?style=for-the-badge&logo=oracle" alt="OCI Generative AI Professional"/>
+  <img src="https://img.shields.io/badge/BeyondTrust-PAM-FF5500?style=for-the-badge" alt="BeyondTrust"/>
+  <img src="https://img.shields.io/badge/Yubico-FIDO2%20%2F%20MFA-84BD00?style=for-the-badge&logo=yubico&logoColor=white" alt="Yubico"/>
+  <img src="https://img.shields.io/badge/SailPoint-Identity%20Security-blue?style=for-the-badge&logo=sailpoint" alt="SailPoint Identity Security"/>
+  <img src="https://img.shields.io/badge/Aviatrix-Multicloud%20Network-darkblue?style=for-the-badge&logo=aviatrix" alt="Aviatrix Multicloud Network Associate"/>
+  <img src="https://img.shields.io/badge/Calico-Certified%20Operator-red?style=for-the-badge&logo=tigera" alt="Calico Certified Operator"/>
+  <img src="https://img.shields.io/badge/IBM-Cybersecurity%20Analyst-052FAD?style=for-the-badge&logo=ibm" alt="IBM Cybersecurity Analyst Professional"/>
+  <img src="https://img.shields.io/badge/Microsoft-SC--900%20%7C%20AZ--900%20%7C%20MS--900-0078D4?style=for-the-badge&logo=microsoft" alt="Microsoft SC-900, AZ-900, MS-900"/>
+</p>
 
 ### How to find me
 
